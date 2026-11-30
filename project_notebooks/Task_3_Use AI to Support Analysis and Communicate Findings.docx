@@ -1,0 +1,49 @@
+
+
+# Task 3: AI Usage, Management Narrative and Evaluation
+
+## 3.1 Record of AI Usage
+
+AI tools were used as a support resource during the project. They helped explain Python code, suggest approaches for data analysis and visualisation, and assist with interpreting statistical outputs.
+
+The analysis was carried out using Python in Jupyter Notebook. The dataset was inspected, cleaned and analysed using pandas, NumPy, Matplotlib and Seaborn. AI-generated suggestions were reviewed and tested before being included in the project.
+
+AI was used to support the work rather than replace the analyst’s judgement. The final decisions about data cleaning, analysis and interpretation were made by reviewing the dataset and the actual outputs.
+
+| Activity | How AI supported the work | How the output was checked |
+|---|---|---|
+| Data analysis | Suggested statistical comparisons and possible analysis methods | Results were calculated from the dataset using Python |
+| Visualisation | Suggested suitable charts for comparing variables | Charts were generated and reviewed against the data |
+| Interpretation | Helped draft explanations of statistical results and charts | Interpretations were compared with the actual results and revised where necessary |
+
+## 3.2 Management Narrative
+
+The purpose of this project was to investigate patterns in healthcare insurance charges and identify factors associated with differences in costs.
+
+The dataset contained 1,338 records and seven variables. During data inspection, one exact duplicate record was identified. One duplicate was removed, leaving 1,337 records for analysis. No missing values or invalid values were identified in the numerical variables checked.
+
+The analysis found a substantial difference in insurance charges by smoking status. The average charge for smokers was approximately 32,050.23, compared with 8,440.66 for non-smokers. This indicates that smoking status was strongly associated with insurance charges in this dataset.
+
+The analysis also examined differences between geographical regions. The Southeast had the highest average charge, at approximately 14,735.41, while the Southwest had the lowest, at approximately 12,346.94.
+
+Age and BMI were examined using correlation analysis and scatter plots. Age had a weak positive correlation with charges (0.2983), while BMI also had a weak positive correlation (0.1984). These results suggest that age and BMI alone do not explain the full variation in insurance charges.
+
+The visualisations supported the statistical findings and helped identify patterns, differences between groups and unusually high charges. The results may help stakeholders understand how insurance charges vary across the population. However, the analysis is exploratory and should not be used by itself to make individual insurance or healthcare decisions.
+
+## 3.3 Evaluation and Limitations
+
+Several limitations should be considered when interpreting the results.
+
+First, the dataset contains a limited number of variables. Factors such as medical history, specific health conditions, treatment details and insurance policy characteristics are not included. These missing factors may contribute to differences in insurance charges.
+
+Second, the analysis identifies associations rather than causal relationships. For example, the higher average charges among smokers do not prove that smoking alone caused the difference. Other variables may also influence the results.
+
+Third, the dataset contains one exact duplicate record. Because there is no unique customer identifier, it is not possible to confirm whether the duplicated rows represent the same individual. Removing one exact duplicate was a data-cleaning decision, and this limitation has been documented.
+
+Fourth, some groups contain fewer observations than others. For example, the BMI Underweight category contains only 21 records, so its results should be interpreted cautiously.
+
+Finally, AI-generated explanations and code suggestions may be incomplete or inaccurate. Outputs were therefore checked against the dataset and executed code. AI was used as an assistance tool, and the analysis and conclusions remain the responsibility of the analyst.
+
+## 3.4 Conclusion
+
+The analysis identified clear differences in insurance charges by smoking status and some variation across geographical regions. Age and BMI showed weak positive linear relationships with charges. The findings provide an exploratory overview of the dataset, but additional variables and further analysis would be required to explain insurance costs more fully.
