@@ -127,3 +127,34 @@ jupyter notebook
 Open the project_notebooks folder and run the notebooks
 in task order. Restart the kernel and run all cells to
 reproduce the analysis and verify the outputs.
+
+
+## Interactive Streamlit Dashboard
+
+The interactive dashboard allows users to explore recorded
+medical insurance charges using age, smoking status and
+geographical region filters.
+
+### Live Dashboard
+
+[Healthcare Insurance Cost Analysis Dashboard](https://healthcare-insurance-cost-analysis.streamlit.app/)
+
+### GitHub Repository
+
+https://github.com/Zainab-Gandomi/Healthcare_insurance_project
+
+### Run the Dashboard Locally
+
+```bash
+python -m streamlit run app.py
+```
+
+### Deployment Environment
+
+- Hosting platform: Streamlit Community Cloud
+- Python version: 3.12
+- Data source: insurance_cleaned_data.csv
+- Dependencies: requirements.txt
+
+The dashboard was deployed using Python 3.12 to address
+compatibility concerns with NumPy under Python 3.14.
