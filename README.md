@@ -158,3 +158,29 @@ python -m streamlit run app.py
 
 The dashboard was deployed using Python 3.12 to address
 compatibility concerns with NumPy under Python 3.14.
+
+
+### Dashboard Testing and Validation
+
+| Test | Expected result | Status |
+|---|---|---|
+| Online deployment | Dashboard opens successfully | Pass |
+| Dataset loading | 1,337 records loaded | Pass |
+| Statistical accuracy | Results agree with the notebook | Pass |
+| Age filter | Records and charts update | Pass |
+| Smoking status filter | Selected smoking groups displayed | Pass |
+| Region filter | Selected regions displayed | Pass |
+| Visualisations | All five charts render correctly | Pass |
+| Empty selections | Warning displayed without crashing | Pass |
+| Restore filters | Original results restored | Pass |
+| Management narrative | Findings and limitations displayed | Pass |
+| Public accessibility | Dashboard accessible without login | Pass |
+
+### Deployment Issue and Resolution
+
+The initial deployment used Python 3.14, which introduced
+compatibility concerns with NumPy 2.2.6 and resulted in
+an unusually long dependency installation process.
+
+The application was redeployed using Python 3.12.
+Following redeployment, the dashboard launched successfully.
