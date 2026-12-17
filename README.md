@@ -40,3 +40,38 @@ Task 1: Business problem definition
 Task 2: Data preparation and analysis  
 Task 3: AI usage and evaluation  
 Task 4: Data management and governance
+
+
+## Code Review and Evaluation (Criterion 2.2)
+
+A manual code review was conducted to improve accuracy,
+readability, reliability and reproducibility.
+
+### Code Improvements
+
+| Original issue | Improvement | Validation |
+|---|---|---|
+| Incorrect BMI category boundaries | Added `right=False` to `pd.cut()` | Boundary-value and record-count tests |
+| Repeated correlation calculations and variable overwriting | Removed duplicated code and introduced descriptive variable names | Correlation matrix comparison and assertions |
+| Dataset path depended on the working directory | Improved relative path handling | Dataset loading test |
+
+### Version Control
+
+Git and GitHub were used to manage incremental project
+development and maintain a history of changes.
+
+Examples of meaningful commits include:
+
+- `d64f0f6` — Data exploration and cleaning.
+- `659cf33` — Addition of the 3D scatter plot.
+- `c818085` — Management decisions and references.
+- `0ca486d` — Code quality, validation and reproducibility.
+
+The commit history demonstrates progressive development
+and provides traceability for project changes.
+
+The `git status` command confirmed that the working
+tree was clean following the latest commit.
+
+Future improvements include using more consistent and
+specific commit messages.
