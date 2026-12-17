@@ -75,3 +75,55 @@ tree was clean following the latest commit.
 
 Future improvements include using more consistent and
 specific commit messages.
+
+
+## Installation and Setup
+
+### Development Environment
+
+- Python 3.10.4
+- Visual Studio Code
+- Jupyter Notebook
+- Python virtual environment (.venv)
+- Git and GitHub
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/Zainab-Gandomi/Healthcare_insurance_project.git
+cd Healthcare_insurance_project
+```
+
+### Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Verify Dependencies
+
+```bash
+python -m pip check
+```
+
+### Run the Jupyter Notebooks
+
+```bash
+jupyter notebook
+```
+
+Open the project_notebooks folder and run the notebooks
+in task order. Restart the kernel and run all cells to
+reproduce the analysis and verify the outputs.
